@@ -2,6 +2,8 @@
 
 Full stack web developer in Charsadda, Pakistan. I build complete, working web products, from business websites to SaaS platforms. I use tools such as Cursor and Claude to work faster, and I handle the planning, structure, testing and final quality myself.
 
+**Portfolio:** https://amnaqasim6246-stack.github.io/amna-portfolio/
+
 ## Currently
 
 - **Full Stack Web Developer Intern** at Digital Zalmi (SMC-Private) Limited (August 2026 – present)
@@ -19,5 +21,6 @@ Full stack web developer in Charsadda, Pakistan. I build complete, working web p
 
 ## Contact
 
+- Portfolio: [amnaqasim6246-stack.github.io/amna-portfolio](https://amnaqasim6246-stack.github.io/amna-portfolio/)
 - Email: [amnaqasim6246@gmail.com](mailto:amnaqasim6246@gmail.com)
-- LinkedIn: [amna-qasim-253ab23a1](https://www.linkedin.com/in/amna-qasim-253ab23a1)
+- LinkedIn: [Amna Qasim](https://www.linkedin.com/in/amna-qasim-74a747452/)
